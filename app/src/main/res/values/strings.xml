@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MarcadorTruco</string>
+    <string name="zerar_hist_rico">Zerar Histórico</string>
+    <string name="hist_de_jogadas">Hist. de jogadas</string>
+    <string name="_12">12</string>
+    <string name="_9">9</string>
+    <string name="_6">6</string>
+    <string name="_3">3</string>
+    <string name="_1">1</string>
+    <string name="_0">0</string>
+    <string name="eles">Eles:</string>
+    <string name="n_s">Nós:</string>
+</resources>
